@@ -1,0 +1,10 @@
+a = 0;
+b = 3;
+do {
+    a = a + 1;
+    if (a != b) {
+        c = a * 2;
+    } else {
+        c = a + b;
+    }
+} while (a < b);
